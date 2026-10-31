@@ -1,8 +1,0 @@
-{
-    "compilerOptions": {
-        "module": "nodenext",
-        "allowImportingTsExtensions": true,
-        "noEmit": true,
-        "types": ["node"]
-    }
-}
