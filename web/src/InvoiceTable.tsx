@@ -2,7 +2,7 @@ import { Invoice } from './invoiceType.ts';
 
 import InvoiceRow from './InvoiceRow.tsx';
 
-interface InvoiceTableProps{
+interface InvoiceTableProps {
     datas: Invoice[];
 }
 
@@ -18,7 +18,10 @@ export default function InvoiceTable(props: InvoiceTableProps) {
             </tr>
         </thead>
         <tbody>
-            {props.datas.map(invoice => <InvoiceRow key={invoice.id} data={invoice} />)}
+            {props.datas.map(invoice => <InvoiceRow
+                key={invoice.id}
+                data={invoice}
+            />)}
         </tbody>
     </table>;
 }

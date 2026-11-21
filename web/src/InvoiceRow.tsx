@@ -11,5 +11,5 @@ export default function InvoiceRow(props: InvoiceRowProps) {
         <td>{props.data.issueDate}</td>
         <td>{props.data.dueDate}</td>
         <td>{props.data.status === 'paid' ? 'Paga' : 'Pendente'}</td>
-    </tr>
+    </tr>;
 }
